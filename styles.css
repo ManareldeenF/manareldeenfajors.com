@@ -1,0 +1,252 @@
+:root {
+  --bg: #faf9f6;
+  --surface: #f3f1ec;
+  --ink: #141413;
+  --muted: #52524e;
+  --border: #d8d5cc;
+  --accent: #1d4ed8;
+  --accent-hover: #1e3a8a;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --surface: #191917;
+    --ink: #ededeb;
+    --muted: #a6a6a0;
+    --border: #2c2c29;
+    --accent: #93c5fd;
+    --accent-hover: #bfdbfe;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 100%;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-size: 1.0625rem;
+}
+
+.page {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 4rem;
+}
+
+.hero {
+  margin-bottom: 1.25rem;
+}
+
+.headshot {
+  display: block;
+  width: 148px;
+  height: 148px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 8vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.identity {
+  margin: 0;
+  font-size: 1.0625rem;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.15rem;
+  padding: 0 0 1.75rem;
+  margin: 0 0 2rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.975rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.work-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.35rem;
+}
+
+.work-list li a {
+  font-weight: 600;
+  font-size: 1.0625rem;
+}
+
+.work-list li p {
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.september {
+  padding: 1.35rem 1.35rem 1.4rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--ink);
+  background-color: var(--surface);
+}
+
+.september-link {
+  margin-top: 1.1rem;
+  font-weight: 600;
+}
+
+.site-footer {
+  margin-top: 3.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.essay-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.essay-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.essay-item a {
+  font-weight: 600;
+}
+
+.essay-meta {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.breadcrumb {
+  margin: 0 0 2rem;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.article-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.article-subtitle {
+  margin: 0.5rem 0 0.75rem;
+  font-size: 1.125rem;
+  color: var(--muted);
+}
+
+.article-body p {
+  margin: 0 0 1.25rem;
+}
+
+.article-body h2 {
+  margin: 2rem 0 0.75rem;
+}
+
+.all-writing {
+  margin-top: 1.1rem;
+  font-size: 0.975rem;
+}
+
+@media (min-width: 480px) {
+  .page {
+    padding: 3rem 1.5rem 5rem;
+  }
+
+  .headshot {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a {
+    transition: color 150ms ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a {
+    transition: none;
+  }
+}
