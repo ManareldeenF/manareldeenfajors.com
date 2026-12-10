@@ -25,18 +25,46 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Nothing Worked at First",
-    "description": "Progress rarely comes from getting it right early. It comes from staying with a problem long enough for its real constraints to become obvious.",
-    "datePublished": "2026-02-08",
-    "url": "https://manareldeenfajors.com/writing/nothing-worked-at-first/",
-    "mainEntityOfPage": "https://manareldeenfajors.com/writing/nothing-worked-at-first/",
-    "image": "https://manareldeenfajors.com/img/headshot.jpg",
-    "author": {
-      "@type": "Person",
-      "name": "Manareldeen Fajors",
-      "url": "https://manareldeenfajors.com/"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Nothing Worked at First",
+        "description": "Progress rarely comes from getting it right early. It comes from staying with a problem long enough for its real constraints to become obvious.",
+        "datePublished": "2026-02-08",
+        "url": "https://manareldeenfajors.com/writing/nothing-worked-at-first/",
+        "mainEntityOfPage": "https://manareldeenfajors.com/writing/nothing-worked-at-first/",
+        "image": "https://manareldeenfajors.com/img/headshot.jpg",
+        "author": {
+          "@type": "Person",
+          "@id": "https://manareldeenfajors.com/#person",
+          "name": "Manareldeen Fajors",
+          "url": "https://manareldeenfajors.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Manareldeen Fajors",
+            "item": "https://manareldeenfajors.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Writing",
+            "item": "https://manareldeenfajors.com/writing/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Nothing Worked at First",
+            "item": "https://manareldeenfajors.com/writing/nothing-worked-at-first/"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -68,6 +96,17 @@
       <p>That was the work.</p>
       </div>
     </article>
+
+    <nav class="essay-pager" aria-label="Essay navigation">
+      <div class="pager-link">
+        <span class="pager-label">← Newer essay</span>
+        <a href="/writing/the-stress-dopamine-trap/" title="The Stress-Dopamine Trap">The Stress-Dopamine Trap</a>
+      </div>
+      <div class="pager-link pager-next">
+        <span class="pager-label">Next essay →</span>
+        <a href="/writing/one-move-won-most-of-my-matches/" title="One Move Won Most of My Matches">One Move Won Most of My Matches</a>
+      </div>
+    </nav>
 
     <footer class="site-footer">
       <a href="/writing/" title="All essays by Manareldeen Fajors">← All writing</a>

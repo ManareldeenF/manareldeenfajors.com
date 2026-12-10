@@ -227,6 +227,49 @@ p:last-child {
   font-size: 0.975rem;
 }
 
+.essay-pager {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.pager-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.pager-next {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.pager-label {
+  font-size: 0.8125rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.pager-link a {
+  font-weight: 600;
+  font-size: 0.975rem;
+}
+
+@media (max-width: 479px) {
+  .essay-pager {
+    grid-template-columns: 1fr;
+  }
+
+  .pager-next {
+    text-align: left;
+    align-items: flex-start;
+  }
+}
+
 @media (min-width: 480px) {
   .page {
     padding: 3rem 1.5rem 5rem;

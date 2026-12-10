@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Manareldeen Fajors — Software Builder</title>
-  <meta name="description" content="Manareldeen Fajors is a software builder. He builds Sudaani, a Sudanese Arabic learning app, and witness-os, a verification runtime for autonomous AI agents.">
+  <meta name="description" content="Manareldeen Fajors is a software builder. He builds Sudaani, a Sudanese Arabic learning app, witness-os, a verification runtime for autonomous AI agents, and GPUEvolve.">
   <link rel="canonical" href="https://manareldeenfajors.com/">
   <link rel="icon" href="/favicon.ico" sizes="200x200">
   <link rel="apple-touch-icon" sizes="200x200" href="/img/headshot.jpg">
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Manareldeen Fajors — Software Builder">
-  <meta property="og:description" content="Manareldeen Fajors is a software builder. He builds Sudaani, a Sudanese Arabic learning app, and witness-os, a verification runtime for autonomous AI agents.">
+  <meta property="og:description" content="Manareldeen Fajors is a software builder. He builds Sudaani, a Sudanese Arabic learning app, witness-os, a verification runtime for autonomous AI agents, and GPUEvolve.">
   <meta property="og:url" content="https://manareldeenfajors.com/">
   <meta property="og:image" content="https://manareldeenfajors.com/img/headshot.jpg">
   <meta property="og:image:alt" content="Manareldeen Fajors">
@@ -20,7 +20,7 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Manareldeen Fajors — Software Builder">
-  <meta name="twitter:description" content="Manareldeen Fajors is a software builder. He builds Sudaani, a Sudanese Arabic learning app, and witness-os, a verification runtime for autonomous AI agents.">
+  <meta name="twitter:description" content="Manareldeen Fajors is a software builder. He builds Sudaani, a Sudanese Arabic learning app, witness-os, a verification runtime for autonomous AI agents, and GPUEvolve.">
   <meta name="twitter:image" content="https://manareldeenfajors.com/img/headshot.jpg">
 
   <link rel="stylesheet" href="/styles.css">
@@ -28,33 +28,67 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Manareldeen Fajors",
-    "url": "https://manareldeenfajors.com/",
-    "image": "https://manareldeenfajors.com/img/headshot.jpg",
-    "jobTitle": "Software Builder",
-    "description": "Software builder. Builds Sudaani, witness-os, and GPUEvolve.",
-    "alumniOf": [
+    "@graph": [
       {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Chicago"
+        "@type": "WebSite",
+        "@id": "https://manareldeenfajors.com/#website",
+        "url": "https://manareldeenfajors.com/",
+        "name": "Manareldeen Fajors",
+        "description": "Software builder. Projects and essays by Manareldeen Fajors.",
+        "publisher": {
+          "@id": "https://manareldeenfajors.com/#person"
+        }
       },
       {
-        "@type": "HighSchool",
-        "name": "Ladue Horton Watkins High School"
+        "@type": "ImageObject",
+        "@id": "https://manareldeenfajors.com/#headshot",
+        "url": "https://manareldeenfajors.com/img/headshot.jpg",
+        "contentUrl": "https://manareldeenfajors.com/img/headshot.jpg",
+        "width": 576,
+        "height": 576,
+        "caption": "Manareldeen Fajors"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://manareldeenfajors.com/#person",
+        "name": "Manareldeen Fajors",
+        "url": "https://manareldeenfajors.com/",
+        "image": {
+          "@id": "https://manareldeenfajors.com/#headshot"
+        },
+        "jobTitle": "Software Builder",
+        "description": "Software builder creating Sudaani, witness-os, and GPUEvolve.",
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Chicago"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Houston"
+          }
+        ],
+        "award": [
+          "University and President's Scholar, University of Chicago",
+          "2nd-degree black belt in Judo and Jujitsu (WWMMA)",
+          "Ten-time state and national Judo gold medalist"
+        ],
+        "knowsAbout": [
+          "Software engineering",
+          "AI agent security",
+          "NVIDIA Triton",
+          "GPU kernel optimization",
+          "Autonomous agents",
+          "Sudanese Arabic"
+        ],
+        "sameAs": [
+          "https://github.com/ManareldeenF",
+          "https://substack.com/@manareldeenfajors",
+          "https://x.com/manarfajors",
+          "https://kushitecapital.org/research",
+          "https://sudaani.app/"
+        ]
       }
-    ],
-    "award": "Three-time First Team All-Conference, wrestling",
-    "knowsAbout": [
-      "Software engineering",
-      "NVIDIA Triton",
-      "Autonomous agents",
-      "Sudanese Arabic"
-    ],
-    "sameAs": [
-      "https://github.com/ManareldeenF",
-      "https://substack.com/@manareldeenfajors",
-      "https://x.com/manarfajors"
     ]
   }
   </script>
@@ -134,15 +168,9 @@
       <p class="all-writing"><a href="/writing/" title="Read all 9 essays by Manareldeen Fajors">All 9 essays →</a></p>
     </section>
 
-    <section class="september" aria-labelledby="september-heading">
-      <h2 id="september-heading">The September thing</h2>
-      <p>In September 2026, during a downtown Columbia pop-up that my father's center runs, I got into an argument over a discount the store's own app was advertising. It ended with three felony charges and a broken tooth.</p>
-      <p>This fall I pleaded in Boone County. Sentencing was withheld and I received two and a half years of probation. No prison, and no conviction if I finish clean. Case 26BA-CR04107.</p>
-    </section>
-
     <section aria-labelledby="before-heading">
       <h2 id="before-heading">Before this</h2>
-      <p>I wrestled at Ladue Horton Watkins and the University of Chicago — 111-11, three-time First Team All-Conference — and hold a black belt in judo.</p>
+      <p>I studied History at the University of Chicago (University and President's Scholar; NCAA Division III wrestling, 8-7) and the University of Houston, with summer fellowships at AEI in Washington, DC and UATX in Austin, and research work at Saint Louis University. Off the keyboard, I hold a 2nd-degree black belt in judo and jujitsu (ten-time state and national gold medalist) and play trumpet and piano.</p>
     </section>
 
     <footer class="site-footer">

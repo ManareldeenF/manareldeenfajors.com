@@ -25,18 +25,46 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "The Infinite Mirror",
-    "description": "A system cannot fully understand itself from the inside. On Gödel's Incompleteness Theorems, consciousness, and the loop between STEM and the Humanities.",
-    "datePublished": "2026-05-30",
-    "url": "https://manareldeenfajors.com/writing/the-infinite-mirror/",
-    "mainEntityOfPage": "https://manareldeenfajors.com/writing/the-infinite-mirror/",
-    "image": "https://manareldeenfajors.com/img/headshot.jpg",
-    "author": {
-      "@type": "Person",
-      "name": "Manareldeen Fajors",
-      "url": "https://manareldeenfajors.com/"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "The Infinite Mirror",
+        "description": "A system cannot fully understand itself from the inside. On Gödel's Incompleteness Theorems, consciousness, and the loop between STEM and the Humanities.",
+        "datePublished": "2026-05-30",
+        "url": "https://manareldeenfajors.com/writing/the-infinite-mirror/",
+        "mainEntityOfPage": "https://manareldeenfajors.com/writing/the-infinite-mirror/",
+        "image": "https://manareldeenfajors.com/img/headshot.jpg",
+        "author": {
+          "@type": "Person",
+          "@id": "https://manareldeenfajors.com/#person",
+          "name": "Manareldeen Fajors",
+          "url": "https://manareldeenfajors.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Manareldeen Fajors",
+            "item": "https://manareldeenfajors.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Writing",
+            "item": "https://manareldeenfajors.com/writing/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Infinite Mirror",
+            "item": "https://manareldeenfajors.com/writing/the-infinite-mirror/"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -68,6 +96,14 @@
       <p>Even if we were to fully map and understand the brain down to the last neuron, the fundamental nature of awareness itself would likely remain unchanged. Consciousness may be integral to reality in the same way the laws of thermodynamics are — not something produced by the system that can be engineered or rewritten from within it, but something the system operates within. The brain can be better understood, better interfaced with, and perhaps even modestly tuned. But the one who is aware — the light by which all experience appears — is not a product of the filter. It is what allows the filter to appear in the first place.</p>
       </div>
     </article>
+
+    <nav class="essay-pager" aria-label="Essay navigation">
+      <div class="pager-link"><span class="pager-label">← Archive</span><a href="/writing/" title="All essays">All 9 essays</a></div>
+      <div class="pager-link pager-next">
+        <span class="pager-label">Next essay →</span>
+        <a href="/writing/the-tiktok-rule/" title="The TikTok Rule">The TikTok Rule</a>
+      </div>
+    </nav>
 
     <footer class="site-footer">
       <a href="/writing/" title="All essays by Manareldeen Fajors">← All writing</a>

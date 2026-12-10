@@ -25,18 +25,46 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "The Left Hemisphere Coup",
-    "description": "Drawing on Iain McGilchrist's The Master and His Emissary, why free choice feels buried when computational abstraction crowds out presence.",
-    "datePublished": "2026-05-02",
-    "url": "https://manareldeenfajors.com/writing/the-left-hemisphere-coup/",
-    "mainEntityOfPage": "https://manareldeenfajors.com/writing/the-left-hemisphere-coup/",
-    "image": "https://manareldeenfajors.com/img/headshot.jpg",
-    "author": {
-      "@type": "Person",
-      "name": "Manareldeen Fajors",
-      "url": "https://manareldeenfajors.com/"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "The Left Hemisphere Coup",
+        "description": "Drawing on Iain McGilchrist's The Master and His Emissary, why free choice feels buried when computational abstraction crowds out presence.",
+        "datePublished": "2026-05-02",
+        "url": "https://manareldeenfajors.com/writing/the-left-hemisphere-coup/",
+        "mainEntityOfPage": "https://manareldeenfajors.com/writing/the-left-hemisphere-coup/",
+        "image": "https://manareldeenfajors.com/img/headshot.jpg",
+        "author": {
+          "@type": "Person",
+          "@id": "https://manareldeenfajors.com/#person",
+          "name": "Manareldeen Fajors",
+          "url": "https://manareldeenfajors.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Manareldeen Fajors",
+            "item": "https://manareldeenfajors.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Writing",
+            "item": "https://manareldeenfajors.com/writing/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Left Hemisphere Coup",
+            "item": "https://manareldeenfajors.com/writing/the-left-hemisphere-coup/"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -67,6 +95,17 @@
       <p>We simply forgot who was supposed to be in charge.</p>
       </div>
     </article>
+
+    <nav class="essay-pager" aria-label="Essay navigation">
+      <div class="pager-link">
+        <span class="pager-label">← Newer essay</span>
+        <a href="/writing/the-tiktok-rule/" title="The TikTok Rule">The TikTok Rule</a>
+      </div>
+      <div class="pager-link pager-next">
+        <span class="pager-label">Next essay →</span>
+        <a href="/writing/the-stress-dopamine-trap/" title="The Stress-Dopamine Trap">The Stress-Dopamine Trap</a>
+      </div>
+    </nav>
 
     <footer class="site-footer">
       <a href="/writing/" title="All essays by Manareldeen Fajors">← All writing</a>

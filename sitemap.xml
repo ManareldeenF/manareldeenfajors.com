@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://manareldeenfajors.com/</loc>
     <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://manareldeenfajors.com/img/headshot.jpg</image:loc>
+      <image:title>Manareldeen Fajors</image:title>
+      <image:caption>Manareldeen Fajors, software builder</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://manareldeenfajors.com/writing/</loc>

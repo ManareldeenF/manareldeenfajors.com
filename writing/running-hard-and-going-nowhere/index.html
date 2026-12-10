@@ -25,18 +25,46 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Running Hard and Going Nowhere",
-    "description": "What two years of daily five-mile runs taught me about mistaking raw effort for real adaptation.",
-    "datePublished": "2026-01-25",
-    "url": "https://manareldeenfajors.com/writing/running-hard-and-going-nowhere/",
-    "mainEntityOfPage": "https://manareldeenfajors.com/writing/running-hard-and-going-nowhere/",
-    "image": "https://manareldeenfajors.com/img/headshot.jpg",
-    "author": {
-      "@type": "Person",
-      "name": "Manareldeen Fajors",
-      "url": "https://manareldeenfajors.com/"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Running Hard and Going Nowhere",
+        "description": "What two years of daily five-mile runs taught me about mistaking raw effort for real adaptation.",
+        "datePublished": "2026-01-25",
+        "url": "https://manareldeenfajors.com/writing/running-hard-and-going-nowhere/",
+        "mainEntityOfPage": "https://manareldeenfajors.com/writing/running-hard-and-going-nowhere/",
+        "image": "https://manareldeenfajors.com/img/headshot.jpg",
+        "author": {
+          "@type": "Person",
+          "@id": "https://manareldeenfajors.com/#person",
+          "name": "Manareldeen Fajors",
+          "url": "https://manareldeenfajors.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Manareldeen Fajors",
+            "item": "https://manareldeenfajors.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Writing",
+            "item": "https://manareldeenfajors.com/writing/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Running Hard and Going Nowhere",
+            "item": "https://manareldeenfajors.com/writing/running-hard-and-going-nowhere/"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -75,6 +103,17 @@
       <p>The progress is minimal.</p>
       </div>
     </article>
+
+    <nav class="essay-pager" aria-label="Essay navigation">
+      <div class="pager-link">
+        <span class="pager-label">← Newer essay</span>
+        <a href="/writing/one-move-won-most-of-my-matches/" title="One Move Won Most of My Matches">One Move Won Most of My Matches</a>
+      </div>
+      <div class="pager-link pager-next">
+        <span class="pager-label">Next essay →</span>
+        <a href="/writing/one-mans-dystopia-is-another-mans-utopia/" title="One Man’s Dystopia is Another Man’s Utopia.">One Man’s Dystopia is Another Man’s Utopia.</a>
+      </div>
+    </nav>
 
     <footer class="site-footer">
       <a href="/writing/" title="All essays by Manareldeen Fajors">← All writing</a>
