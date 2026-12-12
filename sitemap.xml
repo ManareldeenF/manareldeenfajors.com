@@ -3,16 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://manareldeenfajors.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <image:image>
       <image:loc>https://manareldeenfajors.com/img/headshot.jpg</image:loc>
       <image:title>Manareldeen Fajors</image:title>
-      <image:caption>Manareldeen Fajors, software builder</image:caption>
+      <image:caption>Manareldeen Fajors, builder and writer</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://manareldeenfajors.com/writing/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://manareldeenfajors.com/writing/the-infinite-mirror/</loc>
@@ -21,6 +21,10 @@
   <url>
     <loc>https://manareldeenfajors.com/writing/the-tiktok-rule/</loc>
     <lastmod>2026-05-16</lastmod>
+  </url>
+  <url>
+    <loc>https://manareldeenfajors.com/writing/radical-acceptance/</loc>
+    <lastmod>2026-05-09</lastmod>
   </url>
   <url>
     <loc>https://manareldeenfajors.com/writing/the-left-hemisphere-coup/</loc>
@@ -45,6 +49,27 @@
   <url>
     <loc>https://manareldeenfajors.com/writing/one-mans-dystopia-is-another-mans-utopia/</loc>
     <lastmod>2025-07-20</lastmod>
+  </url>
+  <url>
+    <loc>https://manareldeenfajors.com/writing/patience-is-true-love/</loc>
+    <lastmod>2025-02-06</lastmod>
+  </url>
+  <url>
+    <loc>https://manareldeenfajors.com/writing/why-young-people-are-struggling/</loc>
+    <lastmod>2025-01-07</lastmod>
+    <image:image>
+      <image:loc>https://manareldeenfajors.com/img/price-changes-2000-2022.jpg</image:loc>
+      <image:title>Why Young People Are Struggling</image:title>
+      <image:caption>Price changes of consumer goods and services since January 2000. Source: Bureau of Labor Statistics / Visual Capitalist (original concept by Mark J. Perry, AEI).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://manareldeenfajors.com/writing/health-happiness-productivity-trust-truth-empathy/</loc>
+    <lastmod>2025-01-07</lastmod>
+  </url>
+  <url>
+    <loc>https://manareldeenfajors.com/writing/thought-experiment/</loc>
+    <lastmod>2024-11-05</lastmod>
   </url>
   <url>
     <loc>https://manareldeenfajors.com/writing/how-to-stop-life-from-passing-by-too-quickly/</loc>
